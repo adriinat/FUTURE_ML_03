@@ -1,0 +1,38 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Raw resume dataset
+data/raw/resume_dataset/
+
+# Processed candidate data
+data/processed/*.csv
+
+# Candidate ranking and skill-gap reports
+outputs/*ranking*.csv
+outputs/*skill_gap_report.csv
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db

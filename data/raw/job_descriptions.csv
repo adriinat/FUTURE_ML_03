@@ -1,0 +1,41 @@
+job_id,job_title,category,job_description,required_skills,preferred_skills,extracted_skills,required_skill_list,preferred_skill_list
+JOB001,Python Developer,INFORMATION-TECHNOLOGY,"
+We are looking for a Python Developer responsible for developing
+and maintaining applications using Python.
+The candidate should have experience working with SQL, MySQL,
+REST APIs, databases, and software development.
+Knowledge of Flask, FastAPI, Git, Docker, and AWS cloud services
+is desirable.
+",python;sql;mysql;rest api;git,flask;fastapi;docker;aws,"['aws', 'docker', 'fastapi', 'flask', 'git', 'mysql', 'python', 'rest api', 'sql']","['python', 'sql', 'mysql', 'rest api', 'git']","['flask', 'fastapi', 'docker', 'aws']"
+JOB002,Data Scientist,INFORMATION-TECHNOLOGY,"
+        We are seeking a Data Scientist to analyze complex datasets,
+        develop predictive models, and extract meaningful insights.
+        The candidate should understand Python, SQL, Pandas, NumPy,
+        Machine Learning, and Scikit-learn.
+        Experience with XGBoost, TensorFlow, Power BI, and Git
+        will be an advantage.
+        ",python;sql;pandas;numpy;machine learning;scikit-learn,xgboost;tensorflow;power bi;git,"['git', 'machine learning', 'numpy', 'pandas', 'power bi', 'python', 'scikit-learn', 'sql', 'tensorflow', 'xgboost']","['python', 'sql', 'pandas', 'numpy', 'machine learning', 'scikit-learn']","['xgboost', 'tensorflow', 'power bi', 'git']"
+JOB003,HR Manager,HR,"
+        We are hiring an HR Manager to manage recruitment,
+        employee relations, onboarding, and human resource operations.
+        The candidate should have strong communication,
+        leadership, compliance, and training and development skills.
+        Knowledge of talent acquisition, performance assessment,
+        and Microsoft Office is preferred.
+        ",human resources;recruitment;employee relations;onboarding;communication;leadership,talent acquisition;performance assessment;microsoft office;compliance,"['communication', 'compliance', 'employee relations', 'leadership', 'microsoft office', 'onboarding', 'performance assessment', 'recruitment', 'talent acquisition', 'training and development']","['human resources', 'recruitment', 'employee relations', 'onboarding', 'communication', 'leadership']","['talent acquisition', 'performance assessment', 'microsoft office', 'compliance']"
+JOB004,Graphic Designer,DESIGNER,"
+We are looking for a creative Graphic Designer who can create
+visual content and design materials.
+The candidate should have experience with Graphic Design,
+Adobe Photoshop, Adobe Illustrator, Typography,
+Visual Design, and Color Theory.
+Knowledge of Animation, Video Editing, 3D Modelling,
+and Web Design is desirable.
+",graphic design;adobe photoshop;adobe illustrator;typography;visual design;color theory,animation;video editing;3d modelling;web design,"['3d modelling', 'adobe illustrator', 'adobe photoshop', 'animation', 'color theory', 'graphic design', 'typography', 'video editing', 'visual design', 'web design']","['graphic design', 'adobe photoshop', 'adobe illustrator', 'typography', 'visual design', 'color theory']","['animation', 'video editing', '3d modelling', 'web design']"
+JOB005,Chef,CHEF,"
+        We are looking for an experienced Chef responsible for
+        food preparation, cooking, menu planning, and kitchen operations.
+        The candidate should understand food safety,
+        kitchen management, baking, and inventory management.
+        Experience in food production and food service is desirable.
+        ",food preparation;food safety;menu planning;cooking;kitchen management,baking;inventory management;food production;food service,"['baking', 'cooking', 'food preparation', 'food production', 'food safety', 'food service', 'inventory management', 'kitchen management', 'menu planning']","['food preparation', 'food safety', 'menu planning', 'cooking', 'kitchen management']","['baking', 'inventory management', 'food production', 'food service']"
